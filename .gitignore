@@ -1,0 +1,311 @@
+# ==============================================================================
+# EHR Insight - .gitignore
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Environment Variables & Secrets
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+secrets/
+*.pem
+*.key
+*.crt
+*.cer
+*.pfx
+*.p12
+*.jks
+*.keystore
+credentials.json
+service-account*.json
+token.json
+
+# ------------------------------------------------------------------------------
+# Databases & Temporary Data Folders (/data/ is intentionally tracked)
+# ------------------------------------------------------------------------------
+/uploads/
+/exports/
+/downloads/
+
+# Data file formats (commented out so files in /data/ can be committed)
+# *.csv
+# *.tsv
+# *.parquet
+# *.feather
+# *.arrow
+# *.orc
+# *.avro
+# *.jsonl
+# *.ndjson
+# *.xlsx
+# *.xls
+# *.h5
+# *.hdf5
+# *.npy
+# *.npz
+# *.dcm
+# *.nii
+# *.nii.gz
+
+# Local databases & dumps
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.duckdb
+*.duckdb.wal
+*.sql.gz
+*.dump
+*.bak
+
+# ------------------------------------------------------------------------------
+# ML / AI Models, Vector Stores & Experiment Tracking
+# ------------------------------------------------------------------------------
+models/
+checkpoints/
+weights/
+artifacts/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+*.tflite
+*.pb
+*.pkl
+*.pickle
+*.joblib
+
+# Vector DBs & local embeddings/caches
+chroma_db/
+.chroma/
+faiss_index/
+qdrant_storage/
+lancedb/
+.hf_cache/
+huggingface_cache/
+
+# Experiment trackers
+mlruns/
+mlartifacts/
+wandb/
+runs/
+tensorboard/
+lightning_logs/
+.neptune/
+
+# ------------------------------------------------------------------------------
+# Python & uv
+# ------------------------------------------------------------------------------
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+/lib/
+/lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments & package managers
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.uv/
+.uv-cache/
+.pdm-python
+.pdm-build/
+__pypackages__/
+.pixi/
+# Note: uv.lock and .python-version are typically committed for reproducible builds.
+# Uncomment the line below if you prefer not to track uv.lock:
+# uv.lock
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+profile_default/
+ipython_config.py
+
+# Type checking, linting & formatting caches
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.pyright/
+.ruff_cache/
+.pylint.d/
+.hypothesis/
+.tox/
+.nox/
+.cache/
+
+# Unit test & coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+*.py,cover
+nosetests.xml
+junit.xml
+.pytest_cache/
+cover/
+cython_debug/
+
+# Docs builds
+docs/_build/
+site/
+
+# ------------------------------------------------------------------------------
+# Node.js / Frontend (if added later)
+# ------------------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.js
+.npm/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnpm-store/
+
+# Frontend build outputs & framework caches
+.next/
+out/
+.nuxt/
+.output/
+.svelte-kit/
+.astro/
+.vite/
+.turbo/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+next-env.d.ts
+
+# Frontend testing & logs
+coverage/
+playwright-report/
+test-results/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------------------------------------------------------
+# Docker & Infrastructure
+# ------------------------------------------------------------------------------
+.docker/
+docker-compose.override.yml
+*.override.yml
+.terraform/
+*.tfstate
+*.tfstate.*
+.vagrant/
+
+# ------------------------------------------------------------------------------
+# Logs & Temporary Files
+# ------------------------------------------------------------------------------
+logs/
+*.log
+*.log.*
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+*.pid
+*.seed
+*.pid.lock
+
+# ------------------------------------------------------------------------------
+# IDEs & Editors
+# ------------------------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.idea/
+*.iml
+*.iws
+*.ipr
+.fleet/
+*.sublime-workspace
+*.sublime-project
+.spyderproject
+.spyproject
+.ropeproject
+
+# ------------------------------------------------------------------------------
+# OS Files (Windows, macOS, Linux)
+# ------------------------------------------------------------------------------
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Linux
+.directory
+.Trash-*
+.nfs*
