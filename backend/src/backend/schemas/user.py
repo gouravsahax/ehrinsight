@@ -19,10 +19,6 @@ class UserOut(BaseModel):
     model_config = ConfigDict(from_attributes=True)
 
 
-class UserInDB(UserOut):
-    hashed_password: str
-
-
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
